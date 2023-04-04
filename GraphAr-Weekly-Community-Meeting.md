@@ -4,7 +4,7 @@
 
 ### Tuesday, April 4, 2023
 
-- Kicking off community meetings (@weibin)
+- Kicking off community meetings (@acezen)
    - Objectives: informal, communicating between contributors, getting feedback …
    - Format (30 minutes / weekly)
    - Time: Tuesday 7:30 PM
