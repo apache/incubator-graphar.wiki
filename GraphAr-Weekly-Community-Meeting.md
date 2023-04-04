@@ -15,7 +15,7 @@
 - Progress Update
    - Integrate GRIN (@lixueclaire)
 - Discussion and Demos
-   - Store the edge num information with a `edge_count` file ([issue-130](https://github.com/alibaba/GraphAr/issues/130))
+   - Store the edge num information with `edge_count` files ([issue-130](https://github.com/alibaba/GraphAr/issues/130))
    - Add indices for edge ([issue-118](https://github.com/alibaba/GraphAr/issues/118)) & Add adjListInfo for EdgeInfo ([issue-47](https://github.com/alibaba/GraphAr/issues/47))
    - Improve high-level iterator ([issue-78](https://github.com/alibaba/GraphAr/issues/78))
    - The community building (any suggestion?)
