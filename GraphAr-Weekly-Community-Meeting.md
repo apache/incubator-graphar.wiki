@@ -6,7 +6,7 @@
 
 - Kicking off community meetings (@acezen)
    - Objectives: informal, communicating between contributors, getting feedback …
-   - Format (30 minutes / weekly)
+   - Format: (30 minutes / weekly)
    - Time: Tuesday 7:30 PM
    - Tool: Discord
    - Shared file storage: Discord channel
