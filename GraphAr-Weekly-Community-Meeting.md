@@ -9,7 +9,7 @@
    - Format (30 minutes / weekly)
    - Time: Tuesday 7:30 PM
    - Tool: Discord
-   - Shared file storage: 
+   - Shared file storage: Discord channel
 - Announcement / News
    - New committer: @yixinglu
 - Progress Update
