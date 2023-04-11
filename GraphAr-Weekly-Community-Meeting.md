@@ -3,8 +3,10 @@
 ### Discord channel: https://discord.gg/d4Yvvzqk
 
 
-### Tuesday, April 11, 2023
+### Tuesday, April 11, 2023  7:30 PM
 
+- Introduction (@acezen)
+- Announcement / News
 - Progress Update
    - Update file format design：add edge_count (@lixueclaire)
    - Enable read data from s3 (@acezen)
@@ -15,7 +17,7 @@
 
 
 
-### Tuesday, April 4, 2023
+### Tuesday, April 4, 2023 7:30 PM
 
 - Kicking off community meetings (@acezen)
    - Objectives: informal, communicating between contributors, getting feedback …
