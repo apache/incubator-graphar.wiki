@@ -15,7 +15,7 @@
    - Improve high-level iterator: support random-access for EdgeIter? ([issue-78](https://github.com/alibaba/GraphAr/issues/78))
    - Summer code projects from GraphAr
    - Release v0.4.0
-   - Road map update
+   - Road map update (Neo4j->gar->Nebula, Edge Index support, partition support (GraphAr 格式修改相关issue））
 
 
 
