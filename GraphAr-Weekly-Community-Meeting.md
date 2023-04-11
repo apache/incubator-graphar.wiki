@@ -14,6 +14,8 @@
    - Modify the constructor of EdgesCollection to support to select edges for a range of vertex chunks
    - Validate data types ([issue-127](https://github.com/alibaba/GraphAr/issues/127))
    - Improve high-level iterator: support random-access for EdgeIter? ([issue-78](https://github.com/alibaba/GraphAr/issues/78))
+   - Release v0.4.0
+   - Road map update
 
 
 
