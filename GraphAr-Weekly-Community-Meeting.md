@@ -14,6 +14,7 @@
    - Improve high-level iterator: support random-access for EdgeIter? ([issue-78](https://github.com/alibaba/GraphAr/issues/78))
 
 
+
 ### Tuesday, April 4, 2023
 
 - Kicking off community meetings (@acezen)
