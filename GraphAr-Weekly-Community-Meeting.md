@@ -19,3 +19,13 @@
    - Add indices for edge ([issue-118](https://github.com/alibaba/GraphAr/issues/118)) & Add adjListInfo for EdgeInfo ([issue-47](https://github.com/alibaba/GraphAr/issues/47))
    - Improve high-level iterator ([issue-78](https://github.com/alibaba/GraphAr/issues/78))
    - The community building (any suggestion?)
+
+### Tuesday, April 11, 2023
+
+- Progress Update
+   - Update file format design：add edge_count (@lixueclaire)
+   - Enable read data from s3 (@acezen)
+- Discussion and Demos
+   - Modify the constructor of EdgesCollection to support to select edges for a range of vertex chunks
+   - Validate data types ([issue-127](https://github.com/alibaba/GraphAr/issues/127))
+   - Improve high-level iterator: support random-access for EdgeIter? ([issue-78](https://github.com/alibaba/GraphAr/issues/78))
