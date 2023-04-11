@@ -2,7 +2,7 @@
 
 ### Tuesday, April 11, 2023  7:30 PM
 
-#### Join Ali meeting: shorturl.at/bpvwD
+#### Join Ali meeting: https://shorturl.at/bpvwD
 
 - Introduction (@acezen)
 - Announcement / News
