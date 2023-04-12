@@ -10,12 +10,12 @@
    - Update file format design：add edge_count (@lixueclaire)
    - Enable read data from s3 (@acezen)
 - Discussion and Demos
-   - Modify the constructor of EdgesCollection to support to select edges for a range of vertex chunks
+   - Modify the constructor of EdgesCollection to support to select edges for a range of vertex chunks (set the range of edge chunks aside)
    - Validate data types ([issue-127](https://github.com/alibaba/GraphAr/issues/127))
    - Improve high-level iterator: support random-access for EdgeIter? ([issue-78](https://github.com/alibaba/GraphAr/issues/78))
    - Summer code projects from GraphAr
    - Release v0.4.0
-   - Road map update (Neo4j->gar->Nebula, Edge Index support, partition support (GraphAr 格式修改相关issue））
+   - Road map update (Neo4j->gar->Nebula, Edge Index support, partition support (GraphAr format related issue））
 
 
 
