@@ -1,5 +1,21 @@
 ## Agenda
 
+### Tuesday, April 18, 2023  7:30 PM
+
+#### Join Ali meeting: https://shorturl.at/bpvwD
+
+- Introduction(@lixueclaire)
+- Announcement / News
+   - Release [Version 0.4.0](https://github.com/alibaba/GraphAr/releases/tag/v0.4.0)
+- Progress Update
+   - Optimize EdgesCollection (@lixueclaire)
+   - Add validation in C++ writers (@lixueclaire)
+   - Enable read data from s3 (@acezen)
+- Discussion and Demos
+   - GraphAr format update: add vertex-count file for storing edges [issue-126](https://github.com/alibaba/GraphAr/issues/126)
+   - Introduce good first issues
+   - Summer code projects from GraphAr
+
 ### Tuesday, April 11, 2023  7:30 PM
 
 #### Join Ali meeting: https://shorturl.at/bpvwD
