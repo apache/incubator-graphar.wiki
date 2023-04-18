@@ -13,8 +13,8 @@
    - Enable read data from s3 (@acezen)
 - Discussion and Demos
    - GraphAr format update: add vertex-count file for storing edges [issue-126](https://github.com/alibaba/GraphAr/issues/126)
-   - Introduce good first issues
-   - Summer code projects from GraphAr
+   - Introduce good first issues: https://github.com/alibaba/GraphAr/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22
+- Open Discussion
 
 ### Tuesday, April 11, 2023  7:30 PM China Time
 
