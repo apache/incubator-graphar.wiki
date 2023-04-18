@@ -4,7 +4,7 @@
 
 #### Join Ali meeting: https://shorturl.at/qvyFG
 
-- Introduction(@lixueclaire)
+- Introduction (@lixueclaire)
 - Announcement / News
    - Release [Version 0.4.0](https://github.com/alibaba/GraphAr/releases/tag/v0.4.0)
 - Progress Update
