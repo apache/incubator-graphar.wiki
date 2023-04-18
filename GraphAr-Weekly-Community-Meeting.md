@@ -2,7 +2,7 @@
 
 ### Tuesday, April 18, 2023  7:30 PM
 
-#### Join Ali meeting: https://shorturl.at/bpvwD
+#### Join Ali meeting: https://shorturl.at/qvyFG
 
 - Introduction(@lixueclaire)
 - Announcement / News
