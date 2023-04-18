@@ -1,6 +1,6 @@
 ## Agenda
 
-### Tuesday, April 18, 2023  7:30 PM
+### Tuesday, April 18, 2023  7:30 PM China Time
 
 #### Join Ali meeting: https://shorturl.at/qvyFG
 
@@ -16,7 +16,7 @@
    - Introduce good first issues
    - Summer code projects from GraphAr
 
-### Tuesday, April 11, 2023  7:30 PM
+### Tuesday, April 11, 2023  7:30 PM China Time
 
 #### Join Ali meeting: https://shorturl.at/bpvwD
 
@@ -35,7 +35,7 @@
 
 
 
-### Tuesday, April 4, 2023 7:30 PM
+### Tuesday, April 4, 2023 7:30 PM China Time
 
 #### Join discord channel: https://discord.gg/d4Yvvzqk
 
