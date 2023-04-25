@@ -10,4 +10,5 @@ The meeting is typically comprised of 3 parts:
 - Open Discussion.
 
 The meeting agenda and minutes are at
+
 https://github.com/alibaba/GraphAr/wiki/Community-Meeting-Agenda
