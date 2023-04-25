@@ -14,6 +14,7 @@
    - Library: update the Spark library to align with the latest design(@lixueclaire)
 - Discussion and Demos
    - Better Readme & Showcase
+   - Extending other language library: which first, JAVA or rust?
 - Open Discussion
 
 ### Tuesday, April 18, 2023  7:30 PM China Time
