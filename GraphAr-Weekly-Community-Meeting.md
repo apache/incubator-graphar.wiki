@@ -1,5 +1,21 @@
 ## Agenda
 
+### Tuesday, April 25, 2023  7:30 PM China Time
+
+#### Join Ali meeting: TBD
+
+- Introduction (@lixueclaire)
+- Announcement / News
+   - [中文版上手指南](https://mp.weixin.qq.com/s?__biz=Mzg2NDcyMzE5NQ==&mid=2247484895&idx=1&sn=025ea48260a7615a61b85c3b7d8e8d24&chksm=ce644c4bf913c55dcf69c23c95f1b774d312bea2221e10aaeca75a0f91ec19af12bd50d2a111&scene=178&cur_album_id=2210996505870729220#rd)
+- Progress Update
+   - Project: Use single header yaml parser (@acezen)
+   - Project: Fix link configuration (@acezen)
+   - Format: add vertex_count file for storing edges (@lixueclaire)
+   - Library: update the Spark library to align with the latest design(@lixueclaire)
+- Discussion and Demos
+   - Better Readme & Showcase
+- Open Discussion
+
 ### Tuesday, April 18, 2023  7:30 PM China Time
 
 #### Join Ali meeting: https://shorturl.at/qvyFG
