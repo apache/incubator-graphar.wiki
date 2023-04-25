@@ -9,6 +9,8 @@ The meeting is typically comprised of 3 parts:
 - Discuss GraphAr Improvement Proposals.
 - Open Discussion.
 
+As a member of the GraphAr community, you are welcome to join any of the meetings if you are interested in. No registration required.
+
 The meeting agenda and minutes are at
 
 https://github.com/alibaba/GraphAr/wiki/Community-Meeting-Agenda
