@@ -15,6 +15,7 @@
 - Discussion and Demos
    - Better Readme & Showcase
    - Extending other language library: which first, JAVA or rust?
+   - reschedule the time of community meeting?
 - Open Discussion
 
 ### Tuesday, April 18, 2023  7:30 PM China Time
