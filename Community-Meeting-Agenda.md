@@ -16,6 +16,7 @@
 - Discussion and Demos
    - Next steps about file format design
    - Required features to support GraphScope GAE/GIE/GLE through GRIN
+   - How to promote the GraphAr project?
 - Open Discussion
 
 ### Tuesday, April 25, 2023  7:30 PM China Time
