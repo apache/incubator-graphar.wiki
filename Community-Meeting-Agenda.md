@@ -1,5 +1,23 @@
 ## Agenda
 
+### Friday, May 5, 2023  7:30 PM China Time
+
+#### Join Ali meeting: TBD
+
+- Introduction (@lixueclaire)
+- Announcement / News
+   - Proposal for Open Source Promotion Plan (OSPP 2023)
+- Progress Update
+   - Library: Update the Spark library and tests (@lixueclaire)
+   - Project: Fix building arrow bug (@acezen)
+   - Documentation: Refine README (@acezen)
+   - Documentation: Update API Reference (@lixueclaire)
+   - Performance: Optimize the performance of integrating GRIN (@lixueclaire)
+- Discussion and Demos
+   - Next steps about file format design
+   - Required features to support GraphScope GAE/GIE/GLE through GRIN
+- Open Discussion
+
 ### Tuesday, April 25, 2023  7:30 PM China Time
 
 #### Join Ali meeting: https://shorturl.at/hjoFQ
