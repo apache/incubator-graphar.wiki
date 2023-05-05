@@ -4,7 +4,7 @@
 
 #### Join Ali meeting: https://shorturl.at/atzV5
 
-- Introduction (@lixueclaire)
+- Introduction (@acezen)
 - Announcement / News
    - Proposal for Open Source Promotion Plan (OSPP 2023)
 - Progress Update
