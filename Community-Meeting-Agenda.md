@@ -13,7 +13,6 @@
    - Performance: Optimize the performance of integrating GRIN (@lixueclaire)
 - Discussion and Demos
    - Next steps about file format design
-   - Required features to support GraphScope GAE/GIE/GLE through GRIN
    - How to promote the GraphAr project?
 - Open Discussion
 
