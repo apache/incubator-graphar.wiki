@@ -2,7 +2,7 @@
 
 ### Friday, May 5, 2023  7:30 PM China Time
 
-#### Join Ali meeting: TBD
+#### Join Ali meeting: https://shorturl.at/atzV5
 
 - Introduction (@lixueclaire)
 - Announcement / News
