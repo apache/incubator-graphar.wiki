@@ -12,12 +12,14 @@
    - Project: Fix building arrow bug (@acezen)
    - Performance: Optimize the performance of integrating GRIN (@lixueclaire)
 - Discussion and Demos
-   - Next steps about file format design
    - How to promote the GraphAr project?
      - spread the word about GraphAr
        - shared on media: Twitter, Reddit, Hacker News...
        - Write some articles: medium
        - Record videos: youtube
+   - Improve the GraphAr libraries
+       - validate the spark library on real case and using large-scale datasets
+       - extend high-level APIs of the C++ library: graph-level operations? partitioned view?
 - Open Discussion
 
 ### Tuesday, April 25, 2023  7:30 PM China Time
