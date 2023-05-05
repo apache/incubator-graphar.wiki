@@ -14,6 +14,10 @@
 - Discussion and Demos
    - Next steps about file format design
    - How to promote the GraphAr project?
+     - spread the word about GraphAr
+       - shared on media: Twitter, Reddit, Hacker News...
+       - Write some articles: medium
+       - Record videos: youtube
 - Open Discussion
 
 ### Tuesday, April 25, 2023  7:30 PM China Time
