@@ -10,8 +10,6 @@
 - Progress Update
    - Library: Update the Spark library and tests (@lixueclaire)
    - Project: Fix building arrow bug (@acezen)
-   - Documentation: Refine README (@acezen)
-   - Documentation: Update API Reference (@lixueclaire)
    - Performance: Optimize the performance of integrating GRIN (@lixueclaire)
 - Discussion and Demos
    - Next steps about file format design
