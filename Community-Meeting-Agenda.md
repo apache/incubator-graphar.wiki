@@ -6,8 +6,9 @@
 
 - Introduction (@acezen)
 - Progress Update
-   - TBF
+   - 
 - Open Discussion
+  - QA for Summer code
 
 ### Friday, May 5, 2023  7:30 PM China Time
 
