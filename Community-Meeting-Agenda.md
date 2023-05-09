@@ -6,8 +6,9 @@
 
 - Introduction (@acezen)
 - Progress Update
+   - Update VertexIter in the C++ library (@lixueclaire)
+   - Refine building steps in document (@lixueclaire)
    - Graph level API proposal
-   - Refine building steps in document
 - Open Discussion
   - QA for Summer code
 
