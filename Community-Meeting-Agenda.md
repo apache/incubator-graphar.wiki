@@ -1,5 +1,14 @@
 ## Agenda
 
+### Tuesday, May 9, 2023  7:30 PM China Time
+
+#### Join Ali meeting: https://shorturl.at/akmMV
+
+- Introduction (@acezen)
+- Progress Update
+   - TBF
+- Open Discussion
+
 ### Friday, May 5, 2023  7:30 PM China Time
 
 #### Join Ali meeting: https://shorturl.at/atzV5
