@@ -6,7 +6,7 @@
 
 - Introduction (@acezen)
 - Progress Update
-   - 
+   - Graph level API proposal
 - Open Discussion
   - QA for Summer code
 
