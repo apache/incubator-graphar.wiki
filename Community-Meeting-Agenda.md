@@ -10,9 +10,9 @@
 - Progress Update
    - Update getting property value from Vertex/Edge (@lixueclaire)
    - Propose to provide the partition-view of the graph (@lixueclaire)
-- Discussions
+- Discussion and Demos
   - Refine the documentation to introduce format design
-  - Open Discussion
+- Open Discussion
 
 ### Tuesday, May 9, 2023  7:30 PM China Time
 
