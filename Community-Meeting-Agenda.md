@@ -1,5 +1,19 @@
 ## Agenda
 
+### Tuesday, May 16, 2023  7:00 PM China Time
+
+#### Join Ali meeting: TBD
+
+- Introduction (@acezen)
+- Announcement / News
+   - Release [Version 0.5.0](https://github.com/alibaba/GraphAr/releases/tag/v0.5.0)
+- Progress Update
+   - Update getting property value from Vertex/Edge (@lixueclaire)
+   - Propose to provide the partition-view of the graph (@lixueclaire)
+- Discussions
+  - Refine the documentation to introduce format design
+  - Open Discussion
+
 ### Tuesday, May 9, 2023  7:30 PM China Time
 
 #### Join Ali meeting: https://shorturl.at/akmMV
@@ -10,7 +24,7 @@
    - Refine building steps in document (@lixueclaire)
    - Graph level API proposal
 - Open Discussion
-  - QA for Summer code
+   - QA for Summer code
 
 ### Friday, May 5, 2023  7:30 PM China Time
 
