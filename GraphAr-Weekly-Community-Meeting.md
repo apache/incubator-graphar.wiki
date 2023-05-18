@@ -1,7 +1,7 @@
 ## Meeting Information
 
 The community meeting runs weekly on:
-- Tuesday: 7:30 PM - 8 PM China Time / 4:30 AM - 5 AM PT
+- Tuesday: 7:00 PM - 7:30 PM China Time / 4:00 AM - 4:30 AM PT
 
 The meeting is typically comprised of 3 parts:
 - Introduction.
