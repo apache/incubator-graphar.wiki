@@ -1,5 +1,20 @@
 ## Agenda
 
+### Tuesday, May 23, 2023  7:00 PM China Time
+
+#### Join Ali meeting: TBD
+
+- Introduction (@acezen)
+- Announcement / News
+   - [中文教程：使用 GraphAr 导入/导出 Neo4j 图数据](https://mp.weixin.qq.com/s?__biz=Mzg2NDcyMzE5NQ==&mid=2247484931&idx=1&sn=cba1d2df4a92a7e8bab96b182ca32957&chksm=ce644f97f913c68116db49fa4f1899fd61cf07d4b8027e56cb8e39625bca4f2e7a79f157de7a&scene=178&cur_album_id=2210996505870729220#rd) (@lixueclaire)
+- Progress Update
+   - Implement the partition-view for graphs in GraphAr (@lixueclaire)
+   - Refine the documentation to introduce format design (@lixueclaire)
+   - Align arrow version to system if installed (@acezen)
+- Discussion and Demos
+   - Proposal for ApacheCon Asia 2023
+- Open Discussion
+
 ### Tuesday, May 16, 2023  7:00 PM China Time
 
 #### Join Ali meeting: https://shorturl.at/bNOP3
