@@ -14,6 +14,9 @@
 - Discussion and Demos
    - Proposal for ApacheCon Asia 2023
    - Collection of good-first-issue
+     - data types.
+     - payload file format.
+     - more functions for writer.
 - Open Discussion
 
 ### Tuesday, May 16, 2023  7:00 PM China Time
