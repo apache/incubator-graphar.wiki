@@ -17,6 +17,8 @@
      - data types.
      - payload file format.
      - more functions for writer.
+     - examples for different language SDK.
+     - Doc: tutorials.
 - Open Discussion
 
 ### Tuesday, May 16, 2023  7:00 PM China Time
