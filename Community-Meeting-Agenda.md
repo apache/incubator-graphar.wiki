@@ -13,6 +13,7 @@
    - Align arrow version to system if installed (@acezen)
 - Discussion and Demos
    - Proposal for ApacheCon Asia 2023
+   - Collection of good-first-issue
 - Open Discussion
 
 ### Tuesday, May 16, 2023  7:00 PM China Time
