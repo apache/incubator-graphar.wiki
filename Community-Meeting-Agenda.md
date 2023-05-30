@@ -16,7 +16,11 @@
    - Collection of good-first-issue (@lixueclaire, @acezen)
 - Discussion and Demos
    - Easy-use toy tool to generate GraphAr from csv data
-   - Use email list to replace Discord, (
+   - Use email list to replace Discord, from some open source best practice:
+     - 
+   - tutorials of GraphAr (show case, easy to run)
+     - Neo4j - GraphAr - GraphScope
+     - 
 - Open Discussion
 
 ### Tuesday, May 23, 2023  7:00 PM China Time
