@@ -2,7 +2,7 @@
 
 ### Tuesday, May 30, 2023  7:00 PM China Time
 
-#### Join Ali meeting: TBD
+#### Join Ali meeting: https://shorturl.at/clBFV
 
 - Introduction (@acezen)
 - Announcement / News
@@ -16,6 +16,7 @@
    - Collection of good-first-issue (@lixueclaire, @acezen)
 - Discussion and Demos
    - Easy-use toy tool to generate GraphAr from csv data
+   - Use email list to replace Discord, (
 - Open Discussion
 
 ### Tuesday, May 23, 2023  7:00 PM China Time
