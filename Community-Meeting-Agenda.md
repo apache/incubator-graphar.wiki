@@ -20,6 +20,7 @@
      - encourage people to involved
      - democratic communication
      - The discussions in private should be backup in mail list
+   - examples
    - tutorials of GraphAr (show case, easy to run)
      - Neo4j - GraphAr - GraphScope
      - 
