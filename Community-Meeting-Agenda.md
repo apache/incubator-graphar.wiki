@@ -15,15 +15,16 @@
    - Apply for ApacheCon Asia 2023 (@lixueclaire, @acezen)
    - Collection of good-first-issue (@lixueclaire, @acezen)
 - Discussion and Demos
-   - Easy-use toy tool to generate GraphAr from csv data
+   - Easy-use toy tool to generate GraphAr from csv data(wait to discuss)
    - Use email list to replace Discord, from some open source best practice:
      - encourage people to involved
      - democratic communication
      - The discussions in private should be backup in mail list
    - examples
+     - unit test case 增加一些输出(reader)
+     - 中文文档（合适的时候增加），至少 README 有个中文版本
    - tutorials of GraphAr (show case, easy to run)
      - Neo4j - GraphAr - GraphScope
-     - 
 - Open Discussion
 
 ### Tuesday, May 23, 2023  7:00 PM China Time
