@@ -18,7 +18,7 @@
    - Easy-use toy tool to generate GraphAr from csv data
    - Use email list to replace Discord, from some open source best practice:
      - encourage people to involved
-     - democratic communicating
+     - democratic communication
      - The discussions in private should be backup in mail list
    - tutorials of GraphAr (show case, easy to run)
      - Neo4j - GraphAr - GraphScope
