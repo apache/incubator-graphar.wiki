@@ -1,5 +1,23 @@
 ## Agenda
 
+### Tuesday, May 30, 2023  7:00 PM China Time
+
+#### Join Ali meeting: https://shorturl.at/egTW7
+
+- Introduction (@acezen)
+- Announcement / News
+   - New committer: @Ziy1-Tan
+- Progress Update
+   - Fix examples under Release building mode (@lixueclaire)
+   - Improve documentation (@Ziy1-Tan)
+   - Optimize C++ writer (@lixueclaire)
+   - Filter push-down prototype (@Ziy1-Tan)
+   - Apply for ApacheCon Asia 2023 (@lixueclaire, @acezen)
+   - Collection of good-first-issue (@lixueclaire, @acezen)
+- Discussion and Demos
+   - Easy-use toy tool to generate GraphAr from csv data
+- Open Discussion
+
 ### Tuesday, May 23, 2023  7:00 PM China Time
 
 #### Join Ali meeting: https://shorturl.at/egTW7
