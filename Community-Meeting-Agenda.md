@@ -12,6 +12,7 @@
    - Add validation for C++ Builders (@lixueclaire)
 - Discussion and Demos
    - Release version v0.6.0
+   - Validation level of writer/builder: the also could be a validator?
    - Feature planning of June
 - Open Discussion
 
