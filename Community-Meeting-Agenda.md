@@ -11,6 +11,7 @@
    - Proposal for OSPP 2023 projects
    - Add validation for C++ Builders (@lixueclaire)
 - Discussion and Demos
+   - Release version v0.6.0
    - Feature planning of June
 - Open Discussion
 
