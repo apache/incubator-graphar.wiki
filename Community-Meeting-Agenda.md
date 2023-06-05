@@ -1,5 +1,15 @@
 ## Agenda
 
+### Tuesday, June 5, 2023  7:00 PM China Time
+
+#### Join Ali meeting:
+
+- Introduction (@acezen)
+- Announcement / News
+- Progress Update
+- Discussion and Demos
+- Open Discussion
+
 ### Tuesday, May 30, 2023  7:00 PM China Time
 
 #### Join Ali meeting: https://shorturl.at/clBFV
