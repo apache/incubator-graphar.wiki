@@ -14,7 +14,15 @@
 - Discussion and Demos
    - Release version v0.6.0
    - Validation level of writer/builder: the also could be a validator?
+     - to be discussed.
    - Feature planning of June
+     - tutorials / show cases
+     - Spark refine (API, performance)
+     - Examples: reader / writer. (参考 arrow)
+     - Array/Dates data type
+     - C++ library property filter push down
+     - Unify error code / report error
+     - Protobuf graph schema (start up)
 - Open Discussion
 
 ### Tuesday, May 30, 2023  7:00 PM China Time
