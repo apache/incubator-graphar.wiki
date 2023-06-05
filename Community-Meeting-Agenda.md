@@ -1,13 +1,16 @@
 ## Agenda
 
-### Tuesday, June 5, 2023  7:00 PM China Time
+### Monday, June 5, 2023  7:00 PM China Time
 
 #### Join Ali meeting:
 
 - Introduction (@acezen)
 - Announcement / News
 - Progress Update
+   - Proposal for OSPP 2023 projects
+   - Add validation for C++ Builders (@lixueclaire)
 - Discussion and Demos
+   - Feature planning of June
 - Open Discussion
 
 ### Tuesday, May 30, 2023  7:00 PM China Time
