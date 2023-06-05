@@ -2,7 +2,7 @@
 
 ### Monday, June 5, 2023  7:00 PM China Time
 
-#### Join Ali meeting:
+#### Join Ali meeting: https://shorturl.at/cGISW
 
 - Introduction (@acezen)
 - Announcement / News
