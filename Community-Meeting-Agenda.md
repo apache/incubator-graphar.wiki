@@ -7,6 +7,7 @@
 - Introduction (@acezen)
 - Announcement / News
 - Progress Update
+   - Add mail list and community introduction (@acezen)
    - Proposal for OSPP 2023 projects
    - Add validation for C++ Builders (@lixueclaire)
 - Discussion and Demos
