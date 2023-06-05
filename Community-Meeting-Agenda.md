@@ -18,7 +18,7 @@
    - Feature planning of June
      - tutorials / show cases
      - Spark refine (API, performance)
-     - Examples: reader / writer. (参考 arrow)
+     - Examples: reader / writer. (参考 arrow https://github.com/apache/arrow/tree/main/cpp/examples/arrow)
      - Array/Dates data type
      - C++ library property filter push down
      - Unify error code / report error
