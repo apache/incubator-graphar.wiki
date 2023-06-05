@@ -10,6 +10,7 @@
    - Add mail list and community introduction (@acezen)
    - Proposal for OSPP 2023 projects
    - Add validation for C++ Builders (@lixueclaire)
+     - TODO: open an issue to unify the validation 
 - Discussion and Demos
    - Release version v0.6.0
    - Validation level of writer/builder: the also could be a validator?
