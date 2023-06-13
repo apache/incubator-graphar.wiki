@@ -2,7 +2,7 @@
 
 ### Tuesday, June 13, 2023  7:00 PM China Time
 
-#### Join Ali meeting: TBD
+#### Join Ali meeting: https://shorturl.at/zJU28
 
 - Introduction (@acezen)
 - Announcement / News
