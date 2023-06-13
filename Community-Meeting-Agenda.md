@@ -13,6 +13,7 @@
    - Unify Validation in C++ Writer/Builder (@lixueclaire)
    - Bug track of loading from S3 bucket (@acezen)
 - Discussion and Demos
+   - Collection of problems met in building projects 
 - Open Discussion
 
 ### Monday, June 5, 2023  7:00 PM China Time
