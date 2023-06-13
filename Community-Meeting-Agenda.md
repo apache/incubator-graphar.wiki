@@ -1,5 +1,21 @@
 ## Agenda
 
+### Tuesday, June 13, 2023  7:00 PM China Time
+
+#### Join Ali meeting: TBD
+
+- Introduction (@acezen)
+- Announcement / News
+   - New committer: @Thespica
+   - Release [Version 0.6.0](https://github.com/alibaba/GraphAr/releases/tag/v0.6.0)
+- Progress Update
+   - Refine README in cpp about building（@Thespica）
+   - Unify Validation in C++ Writer/Builder (@lixueclaire)
+   - Bug track of loading from S3 bucket (@acezen)
+- Discussion and Demos
+   - 
+- Open Discussion
+
 ### Monday, June 5, 2023  7:00 PM China Time
 
 #### Join Ali meeting: https://shorturl.at/cGISW
