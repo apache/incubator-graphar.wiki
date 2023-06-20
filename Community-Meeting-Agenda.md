@@ -1,5 +1,11 @@
 ## Agenda
 
+### Tuesday, June 20, 2023  7:00 PM China Time
+
+#### Join Ali meeting: https://shorturl.at/zJU28
+
+- Discussion
+
 ### Tuesday, June 13, 2023  7:00 PM China Time
 
 #### Join Ali meeting: https://shorturl.at/zJU28
