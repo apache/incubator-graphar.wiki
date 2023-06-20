@@ -8,6 +8,8 @@
   - filter pushdown for  C++ Reader SDK (@ZiyiTan)
   - Proof for FastFFI (@Thespica)
 - Discussion
+   -`make gar-clformat`: check in CMakeList.txt
+   - description  of dependency.
 
 ### Tuesday, June 13, 2023  7:00 PM China Time
 
