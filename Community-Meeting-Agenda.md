@@ -4,6 +4,9 @@
 
 #### Join Ali meeting: https://shorturl.at/mrxzF
 
+- Progress Update
+  - filter pushdown for  C++ Reader SDK (@ZiyiTan)
+  - Proof for FastFFI (@Thespica)
 - Discussion
 
 ### Tuesday, June 13, 2023  7:00 PM China Time
