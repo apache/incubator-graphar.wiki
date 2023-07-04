@@ -1,5 +1,21 @@
 ## Agenda
 
+### Tuesday, July 4, 2023  7:00 PM China Time
+
+#### Join Ali meeting: https://shorturl.at/yHTU1
+
+- Introduction (@acezen)
+- Announcement / News
+  - LDBC meeting talk (https://www.youtube.com/watch?v=cRikoyDmMks)
+- Progress Update
+  - filter pushdown for  C++ Reader SDK (@ZiyiTan)
+  - zh_cn version README (@acezen)
+  - Generate graph info by given data frame schema (@acezen)
+- Discussion
+   - support PG-Schema (https://arxiv.org/abs/2211.10962) or property graph schema design
+   - summer code project.
+   - Neo4j to GraphAr. (how nebula exchange data from neo4j: https://docs.nebula-graph.io/master/nebula-exchange/use-exchange/ex-ug-import-from-neo4j/)
+
 ### Tuesday, June 20, 2023  7:00 PM China Time
 
 #### Join Ali meeting: https://shorturl.at/mrxzF
