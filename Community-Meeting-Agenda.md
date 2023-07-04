@@ -7,10 +7,12 @@
 - Introduction (@acezen)
 - Announcement / News
   - LDBC meeting talk (https://www.youtube.com/watch?v=cRikoyDmMks)
+  - Communicate with TuGraph
 - Progress Update
-  - filter pushdown for  C++ Reader SDK (@ZiyiTan)
+  - filter pushdown for C++ Reader SDK (@ZiyiTan)
   - zh_cn version README (@acezen)
   - Generate graph info by given data frame schema (@acezen)
+  - Update integration with GRIN, supporting to get a graph in GraphAr through URI (@lixueclaire)
 - Discussion
    - support PG-Schema (https://arxiv.org/abs/2211.10962) or property graph schema design
    - summer code project.
