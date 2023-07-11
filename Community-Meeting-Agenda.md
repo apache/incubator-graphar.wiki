@@ -2,13 +2,14 @@
 
 ### Tuesday, July 11, 2023  7:00 PM China Time
 
-#### Join Ali meeting: TBD
+#### Join Ali meeting: https://shorturl.at/bdhMP
 
 - Introduction (@acezen)
 - Announcement / News
 - Progress Update
   - filter pushdown for C++ Reader SDK (@ZiyiTan)
   - Automatically generate graph info through Spark SDK (@acezen)
+  - A python script to run Neo4j2GraphAr example (@acezen)
   - Logo for GraphAr
 - Discussion
 
