@@ -8,6 +8,7 @@
 - Announcement / News
 - Progress Update
   - filter pushdown for C++ Reader SDK (@ZiyiTan)
+    - another pr for example and tutorial.
   - Automatically generate graph info through Spark SDK (@acezen)
   - A python script to run Neo4j2GraphAr example (@acezen)
   - Logo for GraphAr
