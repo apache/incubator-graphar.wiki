@@ -13,6 +13,8 @@
   - A python script to run Neo4j2GraphAr example (@acezen)
   - Logo for GraphAr
 - Discussion
+ - Add primary key to `GraphWriter`.
+ 
 
 ### Tuesday, July 4, 2023  7:00 PM China Time
 
