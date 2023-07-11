@@ -1,5 +1,17 @@
 ## Agenda
 
+### Tuesday, July 11, 2023  7:00 PM China Time
+
+#### Join Ali meeting: TBD
+
+- Introduction (@acezen)
+- Announcement / News
+- Progress Update
+  - filter pushdown for C++ Reader SDK (@ZiyiTan)
+  - Automatically generate graph info through Spark SDK (@acezen)
+  - Logo for GraphAr
+- Discussion
+
 ### Tuesday, July 4, 2023  7:00 PM China Time
 
 #### Join Ali meeting: https://shorturl.at/yHTU1
