@@ -11,6 +11,4 @@ The meeting is typically comprised of 3 parts:
 
 As a member of the GraphAr community, you are welcome to join any of the meetings if you are interested in. No registration required.
 
-The meeting agenda and minutes are at
-
-https://github.com/alibaba/GraphAr/wiki/Community-Meeting-Agenda
+The meeting agenda and notes are at [google doc](https://docs.google.com/document/d/1fzMW_6lzTbR0YGa3C0pY3ca_ZYuPSBkmrNtfWXlnYr8/edit?usp=sharing)
