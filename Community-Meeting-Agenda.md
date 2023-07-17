@@ -1,5 +1,11 @@
 ## Agenda
 
+### Tuesday, July 18, 2023  7:00 PM China Time
+
+#### Join Ali meeting: https://shorturl.at/kxNQ5
+
+#### Meeting notes: [google doc](https://docs.google.com/document/d/1fzMW_6lzTbR0YGa3C0pY3ca_ZYuPSBkmrNtfWXlnYr8/edit?usp=sharing)
+
 ### Tuesday, July 11, 2023  7:00 PM China Time
 
 #### Join Ali meeting: https://shorturl.at/bdhMP
