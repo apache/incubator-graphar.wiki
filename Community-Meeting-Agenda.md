@@ -1,6 +1,6 @@
 ## Agenda
 
-### Tuesday, July 18, 2023 7:00 PM China Time
+### Tuesday, July 25, 2023 7:00 PM China Time
 
 #### Join Ali meeting: https://shorturl.at/lSX48
 
