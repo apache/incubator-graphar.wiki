@@ -1,5 +1,11 @@
 ## Agenda
 
+### Tuesday, August 01, 2023 7:00 PM China Time
+
+#### Join Ali meeting: https://shorturl.at/abchm
+
+#### Meeting notes: [google doc](https://docs.google.com/document/d/1fzMW_6lzTbR0YGa3C0pY3ca_ZYuPSBkmrNtfWXlnYr8/edit?usp=sharing)
+
 ### Tuesday, July 25, 2023 7:00 PM China Time
 
 #### Join Ali meeting: https://shorturl.at/lSX48
