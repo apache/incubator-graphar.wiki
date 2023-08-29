@@ -1,8 +1,8 @@
 ## Agenda
 
-### Tuesday, August 15, 2023 7:00 PM China Time
+### Tuesday, August 29, 2023 7:00 PM China Time
 
-#### Join Ali meeting: https://shorturl.at/pBDT4
+#### Join Ali meeting: https://shorturl.at/ail46
 
 #### Meeting notes: [google doc](https://docs.google.com/document/d/1fzMW_6lzTbR0YGa3C0pY3ca_ZYuPSBkmrNtfWXlnYr8/edit?usp=sharing)
 
