@@ -1,8 +1,8 @@
 ## Agenda
 
-### Tuesday, October 24, 2023 7:00 PM China Time
+### Tuesday, November 1, 2023 7:00 PM China Time
 
-- Join Ali meeting: https://shorturl.at/EFPW2
+- Join Ali meeting: TBF
 
 - Meeting notes: [google doc](https://docs.google.com/document/d/1fzMW_6lzTbR0YGa3C0pY3ca_ZYuPSBkmrNtfWXlnYr8/edit?usp=sharing)
 
