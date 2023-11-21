@@ -1,8 +1,9 @@
 ## Agenda
 
-### Tuesday, November 15, 2023 7:00 PM China Time
+### Tuesday, November 21, 2023 7:00 PM China Time
 
-- Join Ali meeting: TBF
+- Join Ali meeting: https://alimeeting.alibaba-inc.com/alimeeting/web/webvc/meeting?id=d4d67f30-5b10-43e8-a9d8-b4aa0cd460d1
+
 
 - Meeting notes: [google doc](https://docs.google.com/document/d/1fzMW_6lzTbR0YGa3C0pY3ca_ZYuPSBkmrNtfWXlnYr8/edit?usp=sharing)
 
