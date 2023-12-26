@@ -1,8 +1,8 @@
 ## Agenda
 
-### Thursday, November 30, 2023 7:00 PM China Time
+### Tuesday, December 26, 2023 7:00 PM China Time
 
-- Join Ali meeting: https://alimeeting.alibaba-inc.com/alimeeting/web/webvc/meeting?id=2aaf4e5c-d0e2-4742-bb9a-a539f6062d1b
+- Join Ali meeting: https://shorturl.at/rEW48
 
 
 - Meeting notes: [google doc](https://docs.google.com/document/d/1fzMW_6lzTbR0YGa3C0pY3ca_ZYuPSBkmrNtfWXlnYr8/edit?usp=sharing)
