@@ -1,8 +1,8 @@
 ## Agenda
 
-### Tuesday, December 26, 2023 7:00 PM China Time
+### Thursday, January 11, 2024 7:00 PM China Time
 
-- Join Ali meeting: https://shorturl.at/drsOP
+- Join Zoom meeting: https://us05web.zoom.us/j/81303726099?pwd=ueN5Fcwl8GeNhhEihsv9OFpTjfvA39.1
 
 
 - Meeting notes: [google doc](https://docs.google.com/document/d/1fzMW_6lzTbR0YGa3C0pY3ca_ZYuPSBkmrNtfWXlnYr8/edit?usp=sharing)
