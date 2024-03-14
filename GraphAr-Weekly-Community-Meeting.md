@@ -1,10 +1,9 @@
 ## Meeting Information
 
 The community meeting runs weekly on:
-- Monday: 5:00 PM - 5:30 PM (UTC+8) / 09:00 AM - 09:30 AM (UTC)
+- Tuesday: 5:00 PM - 5:30 PM (UTC+8) / 09:00 AM - 09:30 AM (UTC)
 
 The meeting is typically comprised of 3 parts:
-- Introduction.
 - Progress update: review and address concerns for any open pull requests.
 - Discuss GraphAr Improvement Proposals.
 - Open Discussion.
