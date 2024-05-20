@@ -1,7 +1,7 @@
 ## Meeting Information
 
-The community meeting runs weekly on:
-- Tuesday: 5:00 PM - 5:30 PM (UTC+8) / 09:00 AM - 09:30 AM (UTC)
+The community meeting runs biweekly on:
+- Tuesday: 5:00 PM - 5:30 PM (Beijing Time) / 11:00 AM - 11:30 AM (CET)
 
 The meeting is typically comprised of 3 parts:
 - Progress update: review and address concerns for any open pull requests.
