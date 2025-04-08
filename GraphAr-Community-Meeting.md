@@ -1,5 +1,7 @@
 ## Meeting Information
 
+> NOTE: We are no longer holding biweekly online meetings now—please don't join expecting a meeting.
+
 The community meeting runs biweekly on:
 - Tuesday: 5:00 PM - 5:30 PM (Beijing Time) / 11:00 AM - 11:30 AM (CET)
 
